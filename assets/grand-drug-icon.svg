@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="gdSquircle">
+      <rect x="0" y="0" width="256" height="256" rx="58" ry="58"/>
+    </clipPath>
+    <linearGradient id="gdBg" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E66EE"/>
+      <stop offset="50%" stop-color="#1352D2"/>
+      <stop offset="100%" stop-color="#0A358F"/>
+    </linearGradient>
+    <radialGradient id="gdGlow" cx="128" cy="116" r="126" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5C9AFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0A358F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gdTeal" x1="100" y1="132" x2="156" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34E5CE"/>
+      <stop offset="52%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="gdLeaf" x1="32" y1="98" x2="96" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#45EBCE"/>
+      <stop offset="52%" stop-color="#16C4AD"/>
+      <stop offset="100%" stop-color="#0C9786"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#gdSquircle)">
+    <!-- Clinical royal-blue backdrop -->
+    <rect width="256" height="256" fill="url(#gdBg)"/>
+    <!-- Subtle 4x4 chessboard background motif (opacity tuned for velvet texture) -->
+    <g fill="#FFFFFF" opacity="0.036">
+      <rect x="0"   y="0"   width="64" height="64"/>
+      <rect x="128" y="0"   width="64" height="64"/>
+      <rect x="64"  y="64"  width="64" height="64"/>
+      <rect x="192" y="64"  width="64" height="64"/>
+      <rect x="0"   y="128" width="64" height="64"/>
+      <rect x="128" y="128" width="64" height="64"/>
+      <rect x="64"  y="192" width="64" height="64"/>
+      <rect x="192" y="192" width="64" height="64"/>
+    </g>
+    <rect width="256" height="256" fill="url(#gdGlow)"/>
+
+    <!-- Pharmacognosy leaves (exact symmetrical mirror) -->
+    <g id="gdLeafPair">
+      <path d="M 88 193
+               C 84 181 79 174 71 171
+               C 44 162 29 138 33 101
+               C 69 104 89 131 85 162
+               C 84 168 89 177 95 190 Z"
+            fill="url(#gdLeaf)"/>
+      <!-- Tapered midrib vein curving seamlessly from stem into tip -->
+      <path d="M 89 187
+               C 82 162 67 137 46 117
+               C 65 138 77 163 82 188 Z"
+            fill="#FFFFFF" opacity="0.82"/>
+    </g>
+    <use href="#gdLeafPair" transform="translate(256, 0) scale(-1, 1)"/>
+
+    <!-- Chess Rook crown (battlements) with crisp circular moat over capsule -->
+    <path d="M 90 34
+             H 108 V 50 H 119 V 34
+             H 137 V 50 H 148 V 34
+             H 166 V 65
+             C 162 72 159 80 158 88
+             A 35 35 0 0 0 98 88
+             C 97 80 94 72 90 65 Z"
+          fill="#FFFFFF"/>
+
+    <!-- Central Pharmaceutical Capsule (top white, bottom botanical teal) -->
+    <path d="M 100 106 A 28 28 0 0 1 156 106 V 126 H 100 Z" fill="#FFFFFF"/>
+    <path d="M 100 132 H 156 V 152 A 28 28 0 0 1 100 152 Z" fill="url(#gdTeal)"/>
+
+    <!-- Stepped Chess Rook pedestal base with crisp circular moat below capsule -->
+    <path d="M 98 170
+             A 35 35 0 0 0 158 170
+             C 160 183 168 190 180 193
+             V 201 H 76 V 193
+             C 88 190 96 183 98 170 Z"
+          fill="#FFFFFF"/>
+    <!-- Bottom plinth bar -->
+    <rect x="66" y="207" width="124" height="17" rx="4.5" fill="#FFFFFF"/>
+  </g>
+</svg>
